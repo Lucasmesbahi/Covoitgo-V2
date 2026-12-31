@@ -1,0 +1,3 @@
+CREATE DATABASE covoitgo;
+
+USE DATABASE covoitgo;
